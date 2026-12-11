@@ -10,7 +10,6 @@ Built with Wayground design system (quizizz-ui, Admin theme) tokens.
 
 ## Files
 
-- `project/Main.dc.html`: the 1440×1120 screen.
-- `project/canvas.json`: canvas layout and design notes.
-
-These are source files from a Claude Design canvas artifact. They load `support.js` and a logo asset from the canvas runtime, so they render fully only inside the canvas.
+- `public/index.html`: standalone version of the screen. Opens in any browser; this is what Vercel serves.
+- `public/wayground-logo.png`: logo used by the page.
+- `project/Main.dc.html` and `project/canvas.json`: the original Claude Design canvas source. These render fully only inside the canvas.
