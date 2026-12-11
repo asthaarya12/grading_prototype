@@ -25,3 +25,17 @@ Most controls work: add/remove papers (menu, or drag files onto the card), class
 - `public/copy-redesign.html`: the earlier static copy redesign.
 - `public/*.png`: logo and paper images.
 - `project/`: the original Claude Design canvas source for the copy redesign.
+
+## Review friction canvas
+
+`canvas/review-friction/` holds the source of the "Grade Papers — Review friction explorations" design canvas (Claude Design): one `.dc.html` file per screen, plus `canvas.json` for the board layout. The "Prototype- screen by screen view" row on that canvas is:
+
+- `Landing.dc.html`: landing, no papers yet
+- `Main-fleu.dc.html`: upload and set up
+- `Grading-j3x5.dc.html`: grading in progress
+- `ReviewRubricCollapsed.dc.html`: review by question, rubric collapsed
+- `ReviewByQuestion-g2jl-geoz.dc.html`: review by question, rubric opened
+- `ReviewApproveDialog.dc.html` and `ReviewApproveDialogLater.dc.html`: Approve all confirm dialog, two variants
+- `Report-jaa8.dc.html`: view report
+
+These files need the Claude Design canvas runtime to render; images they reference by `/_blob/...` are stored in the canvas, not in this folder.

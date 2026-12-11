@@ -1,0 +1,374 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Grading-j3x5.dc.html": {
+      "expand": "fill",
+      "h": 830,
+      "is_interactive": true,
+      "title": "1b · Grading in progress copy",
+      "w": 1440,
+      "x": 3000,
+      "y": 8059
+    },
+    "Grading.dc.html": {
+      "expand": "fill",
+      "h": 830,
+      "is_interactive": true,
+      "title": "1b · Grading in progress",
+      "w": 1440,
+      "x": 1520,
+      "y": 0
+    },
+    "Landing.dc.html": {
+      "expand": "fill",
+      "h": 1370,
+      "is_interactive": true,
+      "title": "0 · Landing: no papers yet",
+      "w": 1440,
+      "x": -68,
+      "y": 8059
+    },
+    "Main-fleu.dc.html": {
+      "expand": "fill",
+      "h": 1370,
+      "is_interactive": true,
+      "title": "1 · Upload and set up copy",
+      "w": 1440,
+      "x": 1471,
+      "y": 8059
+    },
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 1370,
+      "is_interactive": true,
+      "title": "1 · Upload and set up",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "PapersAddMenu.dc.html": {
+      "expand": "fill",
+      "h": 1500,
+      "is_interactive": true,
+      "page": "page-j36tkc",
+      "title": "Papers read · Add more papers menu open",
+      "w": 1440,
+      "x": 1520,
+      "y": 0
+    },
+    "PapersNeedNames.dc.html": {
+      "expand": "fill",
+      "h": 1640,
+      "is_interactive": true,
+      "page": "page-j36tkc",
+      "title": "Papers read · names need fixing",
+      "w": 1440,
+      "x": 3040,
+      "y": 0
+    },
+    "PapersReady.dc.html": {
+      "expand": "fill",
+      "h": 1500,
+      "is_interactive": true,
+      "page": "page-j36tkc",
+      "title": "Papers read · no errors",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Report-jaa8-lriy.dc.html": {
+      "expand": "fill",
+      "h": 830,
+      "is_interactive": true,
+      "title": "3 · View report copy 2",
+      "w": 1440,
+      "x": 9394,
+      "y": 12708
+    },
+    "Report-jaa8.dc.html": {
+      "expand": "fill",
+      "h": 830,
+      "is_interactive": true,
+      "title": "3 · View report copy",
+      "w": 1440,
+      "x": 9103,
+      "y": 8059
+    },
+    "Report.dc.html": {
+      "expand": "fill",
+      "h": 830,
+      "is_interactive": true,
+      "title": "3 · View report",
+      "w": 1440,
+      "x": 4560,
+      "y": 0
+    },
+    "ReportPending.dc.html": {
+      "expand": "fill",
+      "h": 1060,
+      "is_interactive": true,
+      "title": "A1 · Report: scores hidden until reviewed",
+      "w": 1440,
+      "x": 3061,
+      "y": 1776
+    },
+    "ReportPending2.dc.html": {
+      "expand": "fill",
+      "h": 1060,
+      "is_interactive": true,
+      "title": "A2 · Report: greyed ring, –/11, review pending",
+      "w": 1440,
+      "x": 21,
+      "y": 1776
+    },
+    "Review.dc.html": {
+      "expand": "fill",
+      "h": 1000,
+      "is_interactive": true,
+      "title": "2 · Review a submission",
+      "w": 1440,
+      "x": 3040,
+      "y": 0
+    },
+    "ReviewApproveDialog.dc.html": {
+      "expand": "fill",
+      "h": 900,
+      "is_interactive": true,
+      "title": "B1 · Approve all: confirm dialog",
+      "w": 1440,
+      "x": 7555,
+      "y": 8059
+    },
+    "ReviewApproveDialogLater.dc.html": {
+      "expand": "fill",
+      "h": 900,
+      "is_interactive": true,
+      "title": "B1 · Approve all: confirm dialog, review later option",
+      "w": 1440,
+      "x": 7860,
+      "y": 12708
+    },
+    "ReviewByQuestion-g2jl-geoz-iagy.dc.html": {
+      "expand": "fill",
+      "h": 3650,
+      "is_interactive": true,
+      "title": "B1 · Review by question (Q3, all students) Rubric opened view copy",
+      "w": 1440,
+      "x": 6326,
+      "y": 12708
+    },
+    "ReviewByQuestion-g2jl-geoz.dc.html": {
+      "expand": "fill",
+      "h": 3650,
+      "is_interactive": true,
+      "title": "B1 · Review by question (Q3, all students) Rubric opened view",
+      "w": 1440,
+      "x": 6035,
+      "y": 8059
+    },
+    "ReviewByQuestion-g2jl.dc.html": {
+      "expand": "fill",
+      "h": 3650,
+      "is_interactive": true,
+      "title": "B1 · Review by question (Q3, all students) copy",
+      "w": 1440,
+      "x": 0,
+      "y": 3271
+    },
+    "ReviewByQuestion.dc.html": {
+      "expand": "fill",
+      "h": 3650,
+      "is_interactive": true,
+      "title": "B1 · Review by question (Q3, all students)",
+      "w": 1440,
+      "x": 3088,
+      "y": 3234
+    },
+    "ReviewByStudent.dc.html": {
+      "expand": "fill",
+      "h": 3300,
+      "is_interactive": true,
+      "title": "B2 · Review by student (Chaitanya, all questions)",
+      "w": 1440,
+      "x": 1571,
+      "y": 3234
+    },
+    "ReviewRubricCollapsed-teiz.dc.html": {
+      "expand": "fill",
+      "h": 2600,
+      "is_interactive": true,
+      "title": "B1 · Review by question, rubric collapsed copy",
+      "w": 1440,
+      "x": 4809,
+      "y": 12708
+    },
+    "ReviewRubricCollapsed.dc.html": {
+      "expand": "fill",
+      "h": 2600,
+      "is_interactive": true,
+      "title": "B1 · Review by question, rubric collapsed",
+      "w": 1440,
+      "x": 4518,
+      "y": 8059
+    },
+    "StudentReview.dc.html": {
+      "expand": "fill",
+      "h": 830,
+      "is_interactive": true,
+      "title": "A3 · Review: Chaitanya’s responses (draft scores)- when Review is clicked",
+      "w": 1440,
+      "x": 1541,
+      "y": 1776
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-09T06:20:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "current",
+    "decisions-principle",
+    "decisions-s1",
+    "decisions-s2",
+    "decisions-s3",
+    "decisions-s4",
+    "exploreA",
+    "exploreB",
+    "note-11ffrj",
+    "note-3ydt7x",
+    "note-mcm5fn"
+  ],
+  "notes": {
+    "current": {
+      "kind": "title1",
+      "maxW": 6000,
+      "text": "Current design",
+      "w": 240,
+      "x": 0,
+      "y": -1420
+    },
+    "decisions-principle": {
+      "fill": "gray",
+      "size": 28,
+      "text": "Separate **access to grading results** from **approval to share grading results**. \nTeachers should always be able to see progress and AI-generated outputs; human review should govern external release, not access to the workflow.\n\nOverarching principle: \nBuild trust through individual review, enable comprehensive review in Reports, and enforce human-in-the-loop before external sharing; without blocking teachers from accessing AI-generated results.",
+      "w": 2000,
+      "x": 0,
+      "y": -1190
+    },
+    "decisions-s1": {
+      "fill": "gray",
+      "size": 24,
+      "text": "Screen 1: Upload papers & set up grading\n\nTeacher JTBD: Upload student papers, configure grading preferences, and get grading started with minimal effort.\n\nDecision: No major changes to the existing setup experience as part of this review-flow decision.\n- Teachers upload their student papers and configure grading inputs.\n- Once grading starts, teachers can proceed to the next stage.\n- The experience should not require teachers to review every submission before they can see the grading output.",
+      "w": 1430,
+      "x": 0,
+      "y": -679
+    },
+    "decisions-s2": {
+      "fill": "gray",
+      "size": 24,
+      "text": "Screen 2: Review submission\n\nJTBD: Review and approve a student's AI-graded submission. (functionality to do more reviews should exist, but not optimized for)\n\nPurpose: Build trust in AI grading.\n\n\nPOV:\n- Help teachers validate that AI has correctly read and evaluated student responses.\n- Optimize for reviewing one submission at a time. (question view)\n- Retain the existing layout, transposing questions and students.\n- Show the student's response, AI evaluation and generated score for review.\n- Teachers can skip this screen and proceed to Reports without reviewing all submissions.\n- Teachers can return to review submissions later from Reports.\n\nApprove a student (not question) functionality exists currently. ",
+      "w": 1415,
+      "x": 3065,
+      "y": -780
+    },
+    "decisions-s3": {
+      "fill": "gray",
+      "size": 24,
+      "text": "Screen 3: Reports\n\nJTBD: Review AI-generated grades in detail, make corrections and finalize student results.\nPurpose: Enable comprehensive review and give teachers control over grading outcomes.\n\nDecisions:\n- Reports is the primary destination for extensive review.\n- Support two review modes:\n   • Participant view: Review an individual student's grades and edit scores.\n   • Question view: Evaluate responses across students and edit individual scores.\n- Clearly mark open-ended responses as Ready to review.\n- Teachers can view AI-generated scores even when review is pending.\n- Teachers can review progressively without being forced to review all submissions upfront.",
+      "w": 1440,
+      "x": 4582,
+      "y": -780
+    },
+    "decisions-s4": {
+      "fill": "gray",
+      "size": 24,
+      "text": "Screen 4: External sharing & printing\n\nJTBD: Share finalized grading results with students and parents.\nPurpose: Ensure human oversight before AI-generated grades are shared externally.\n\nDecisions:\n- Reports pending teacher review must be clearly marked Teacher review pending.\n- Apply this indication to both externally shared and printed reports.\n- Do not present AI-generated grades externally as teacher-approved until reviewed.\n- Do not block teachers from accessing their own grading results.",
+      "w": 1440,
+      "x": 6061,
+      "y": -780
+    },
+    "exploreA": {
+      "kind": "title1",
+      "maxW": 6000,
+      "text": "Exploration A · Review friction on the report page",
+      "w": 240,
+      "x": 0,
+      "y": 1510
+    },
+    "exploreB": {
+      "kind": "title1",
+      "maxW": 6000,
+      "text": "Exploration B · Review screen, by question",
+      "w": 240,
+      "x": 0,
+      "y": 2970
+    },
+    "note-11ffrj": {
+      "bold": false,
+      "kind": "title1",
+      "size": 28,
+      "text": "As soon as they add, click on one approved score, the View Report button enables. ",
+      "w": 240,
+      "x": 1571,
+      "y": 3081
+    },
+    "note-3ydt7x": {
+      "kind": "title1",
+      "maxW": 6000,
+      "text": "Prototype- screen by screen view",
+      "w": 240,
+      "x": -68,
+      "y": 7748
+    },
+    "note-mcm5fn": {
+      "kind": "title1",
+      "maxW": 6000,
+      "text": "Other explorations",
+      "w": 240,
+      "x": 3300,
+      "y": 12547
+    }
+  },
+  "order": [
+    "PapersReady.dc.html",
+    "PapersAddMenu.dc.html",
+    "PapersNeedNames.dc.html",
+    "Main.dc.html",
+    "Grading.dc.html",
+    "Review.dc.html",
+    "Report.dc.html",
+    "ReportPending.dc.html",
+    "ReportPending2.dc.html",
+    "StudentReview.dc.html",
+    "ReviewByQuestion.dc.html",
+    "ReviewByStudent.dc.html",
+    "ReviewByQuestion-g2jl.dc.html",
+    "Landing.dc.html",
+    "Main-fleu.dc.html",
+    "Grading-j3x5.dc.html",
+    "Report-jaa8.dc.html",
+    "ReviewByQuestion-g2jl-geoz.dc.html",
+    "ReviewRubricCollapsed.dc.html",
+    "ReviewByQuestion-g2jl-geoz-iagy.dc.html",
+    "ReviewRubricCollapsed-teiz.dc.html",
+    "ReviewApproveDialog.dc.html",
+    "ReviewApproveDialogLater.dc.html",
+    "Report-jaa8-lriy.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "name": "Page 1"
+    },
+    {
+      "id": "page-j36tkc",
+      "name": "First screen states"
+    }
+  ],
+  "title": "Grade Papers — Review friction explorations"
+}
