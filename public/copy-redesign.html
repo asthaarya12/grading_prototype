@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Grade student papers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#B30562}a:hover{color:#ED0480}
+button:focus-visible,a:focus-visible{outline:2px solid #ED0480;outline-offset:2px}
+</style>
+</head>
+<body>
+<div style="width: 1440px; height: 1120px; display: flex; background: #FFFFFF; font-family: 'DM Sans', system-ui, sans-serif; color: #121517; overflow: hidden; -webkit-font-smoothing: antialiased; position: relative">
+
+  <nav data-ds="shell-layout MiniSideBar" aria-label="Main" style="width: 88px; flex: none; box-sizing: border-box; background: #F9FAFB; border-right: 1px solid #DFE2E7; padding: 20px 0 16px; display: flex; flex-direction: column; align-items: center; justify-content: space-between">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; width: 100%">
+      <img src="wayground-logo.png" alt="Wayground" width="36" height="36" style="display: block; margin-bottom: 10px">
+      <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #50575E; font-size: 11px; line-height: 14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</a>
+      <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #50575E; font-size: 11px; line-height: 14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>My library</a>
+      <a href="#" aria-current="page" style="display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #121517; font-size: 11px; line-height: 14px; font-weight: 600"><span style="display: flex; padding: 6px; border-radius: 10px; border: 1px solid #DFE2E7; background: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9h9a9 9 0 1 1-9-9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg></span>Reports</a>
+      <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #50575E; font-size: 11px; line-height: 14px; text-align: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11h6M9 15h3"/></svg>Common<br>Assessments</a>
+      <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #50575E; font-size: 11px; line-height: 14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg>Students</a>
+      <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #50575E; font-size: 11px; line-height: 14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4l1.6 4.4L16 10l-4.4 1.6L10 16l-1.6-4.4L4 10l4.4-1.6zM18 3v4M16 5h4"/></svg>AI Launchpad</a>
+      <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #50575E; font-size: 11px; line-height: 14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4c3-1 6-1 6-1s0 3-1 6l-6 6-5-5zM9 15l-3 3M8 10H5l-2 3h4M14 16v3l-3 2v-4"/></svg>Playground</a>
+    </div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+      <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #50575E; font-size: 11px; line-height: 14px; text-align: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M4.2 6l2.6 1.5M17.2 16.5l2.6 1.5M4.2 18l2.6-1.5M17.2 7.5 19.8 6"/></svg>Admin<br>controls</a>
+      <span role="img" aria-label="Astha, profile" style="width: 40px; height: 40px; border-radius: 9999px; background: #8854C0; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 600">A</span>
+    </div>
+  </nav>
+
+  <aside aria-label="Reports" style="width: 296px; flex: none; box-sizing: border-box; background: #F9FAFB; border-right: 1px solid #DFE2E7; padding: 24px 16px; display: flex; flex-direction: column; gap: 8px; position: relative">
+    <h2 style="margin: 0 0 12px 12px; font-size: 18px; line-height: 28px; font-weight: 600">Reports</h2>
+    <a href="#" data-ds="NavItem" style="display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; border: 1px solid transparent; color: #50575E; font-size: 14px; line-height: 20px; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9h9a9 9 0 1 1-9-9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg>Session reports</a>
+    <a href="#" aria-current="page" aria-describedby="nav-tip" data-ds="NavItem selected" style="display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; border: 1px solid #DFE2E7; background: #FFFFFF; color: #121517; font-size: 14px; line-height: 20px; font-weight: 600; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h5M14 3l5 5h-5zM14 19l6-6 2 2-6 6h-2z"/></svg><span style="flex: 1">Grade Papers</span><span data-ds="Pill variant=action-outline size=sm" style="height: 20px; padding: 0 8px; border-radius: 6px; border: 1px solid rgba(237,4,128,.4); color: #ED0480; font-size: 11px; line-height: 18px; font-weight: 600; box-sizing: border-box">New</span></a>
+
+    <div id="nav-tip" role="tooltip" data-ds="Tooltip variant=primary position=bottom (Admin: bg surface.dark.80 + backdrop-blur 8px, text light.primary, textVariant content.small.bold, rounded lg, p-4, shadow lg, max-w-60, lineClamp 3)" style="position: absolute; left: 28px; top: 176px; z-index: 5; width: 240px; box-sizing: border-box; padding: 16px; border-radius: 8px; background: rgba(18,21,23,0.8); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); color: #FFFFFF; box-shadow: 0 12px 16px -4px rgba(38,42,48,0.08), 0 4px 6px -2px rgba(38,42,48,0.03)">
+      <svg aria-hidden="true" width="28" height="8" viewBox="0 0 28 8" style="position: absolute; left: 106px; top: -8px; transform: rotate(180deg)"><path d="M12.5858 7.34655L9.74904 4.1821C8.36542 2.63866 7.67361 1.86694 6.86628 1.31506C6.1505 0.825759 5.37015 0.465186 4.55386 0.246574C3.63316 0 2.65479 0 0.698068 0H27.3019C25.3452 0 24.3668 0 23.4461 0.246574C22.6299 0.465186 21.8495 0.825759 21.1337 1.31506C20.3264 1.86694 19.6346 2.63866 18.251 4.18211L15.4142 7.34655C14.6332 8.21782 13.3668 8.21782 12.5858 7.34655Z" fill="rgba(18,21,23,0.8)"/></svg>
+      <span style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; overflow-wrap: anywhere; font-size: 12px; line-height: 16px; font-weight: 600">Grade any paper assignment, even one created outside Wayground</span>
+    </div>
+  </aside>
+
+  <div style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+    <header data-ds="Sticky page header + PageTitle" style="flex: none; padding: 28px 40px 0">
+      <div style="max-width: 960px; margin: 0 auto; display: flex; align-items: flex-start; gap: 24px">
+        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+          <h1 data-ds="Heading textVariant=heading.large" style="margin: 0; font-size: 24px; line-height: 32px; font-weight: 600; letter-spacing: -0.015em">Grade student papers</h1>
+          <p data-ds="Text textVariant=content.base textColor=dark.secondary (page helper)" style="margin: 0; max-width: 620px; font-size: 14px; line-height: 20px; color: #50575E">Bring any paper-based assignments to Wayground and let AI help with grading.</p>
+        </div>
+        <div style="flex: none; display: flex; align-items: center; gap: 12px; padding-top: 0">
+          <span id="cta-hint" style="font-size: 12px; line-height: 16px; color: #50575E">Add papers first</span>
+          <button aria-disabled="true" aria-describedby="cta-hint" data-ds="Button variant=primary size=lg tIcon=arrow-right disabled" style="height: 40px; padding: 8px 16px; border: 1px solid transparent; border-radius: 12px; background: #EAEDF0; color: #50575E; font: inherit; font-size: 14px; line-height: 24px; font-weight: 600; display: flex; align-items: center; gap: 8px">Start grading<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <ol data-ds="Stepper size=sm" aria-label="Steps to grade papers" style="max-width: 960px; margin: 20px auto 0; padding: 0 0 20px; list-style: none; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid #DFE2E7">
+        <li aria-current="step" style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 28px; height: 28px; border-radius: 9999px; background: #FF319F; color: #FFFFFF; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">1</span><span style="font-size: 14px; font-weight: 600">Upload and set up</span></li>
+        <li aria-hidden="true" style="width: 40px; height: 1px; background: #DFE2E7"></li>
+        <li style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 28px; height: 28px; border-radius: 9999px; background: #EAEDF0; color: #50575E; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">2</span><span style="font-size: 14px; font-weight: 500; color: #262A30">Review a submission</span></li>
+        <li aria-hidden="true" style="width: 40px; height: 1px; background: #DFE2E7"></li>
+        <li style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 28px; height: 28px; border-radius: 9999px; background: #EAEDF0; color: #50575E; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">3</span><span style="font-size: 14px; font-weight: 500; color: #262A30">View Reports</span></li>
+      </ol>
+    </header>
+
+    <main style="flex: 1; padding: 24px 40px 48px">
+      <div style="max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+
+        <section aria-labelledby="papers-h" style="background: #FFFFFF; border: 1px solid #DFE2E7; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+          <h2 id="papers-h" style="margin: 0; font-size: 18px; line-height: 28px; font-weight: 600; letter-spacing: -0.01em">Add your students' papers</h2>
+          <div data-ds="FileDropzone" style="min-height: 248px; border: 2px dashed #C9CED4; border-radius: 12px; background: #F9FAFB; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 24px; text-align: center; box-sizing: border-box">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="#50575E" aria-hidden="true"><path d="M6 2h8l6 6v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z"/><path d="M12 11l-3.5 3.5h2.5V18h2v-3.5h2.5z" fill="#FFFFFF"/></svg>
+            <span style="font-size: 16px; line-height: 24px; font-weight: 600; letter-spacing: -0.01em; margin-top: 4px">Drop student papers here</span>
+            <span style="font-size: 14px; line-height: 20px; color: #50575E">PDFs or photos, up to 25 MB each. Scanning opens the free Wayground app.</span>
+            <div style="display: flex; gap: 12px; margin-top: 12px; flex-wrap: wrap; justify-content: center">
+              <button data-ds="Button variant=other size=lg lIcon=arrow-up-from-bracket" style="height: 40px; padding: 8px 16px; border: 1px solid #C9CED4; border-radius: 12px; background: #FFFFFF; color: #121517; font: inherit; font-size: 14px; line-height: 24px; font-weight: 600; display: flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>Upload from computer</button>
+              <button data-ds="Button variant=other size=lg lIcon=google-drive" style="height: 40px; padding: 8px 16px; border: 1px solid #C9CED4; border-radius: 12px; background: #FFFFFF; color: #121517; font: inherit; font-size: 14px; line-height: 24px; font-weight: 600; display: flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.2 3h7.6l6 10.4h-7.6z" fill="#FBBC04"/><path d="M2.2 13.4 6 20h12l-3.8-6.6z" fill="#4285F4"/><path d="M8.2 3 2.2 13.4 6 20l6-10.4z" fill="#0F9D58"/></svg>Google Drive</button>
+              <button data-ds="Button variant=other size=lg lIcon=mobile" style="height: 40px; padding: 8px 16px; border: 1px solid #C9CED4; border-radius: 12px; background: #FFFFFF; color: #121517; font: inherit; font-size: 14px; line-height: 24px; font-weight: 600; display: flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Scan with phone or iPad</button>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="class-h" style="background: #FFFFFF; border: 1px solid #DFE2E7; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+          <h2 id="class-h" style="margin: 0; font-size: 18px; line-height: 28px; font-weight: 600; letter-spacing: -0.01em">Class<span style="font-size: 14px; font-weight: 400; color: #50575E"> · Optional</span></h2>
+          <p style="margin: 0; font-size: 14px; line-height: 20px; color: #50575E">Pick the class these papers are from. We match each name to its students and can send grades to Google Classroom.</p>
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 20px; border-radius: 8px; background: #F9FAFB">
+            <span style="font-size: 14px; line-height: 20px; font-weight: 600">Not assigned to a class</span>
+            <button data-ds="Button variant=other size=md" style="height: 36px; padding: 8px 16px; border: 1px solid #C9CED4; border-radius: 10px; background: #FFFFFF; color: #121517; font: inherit; font-size: 14px; font-weight: 600">Select a class</button>
+          </div>
+        </section>
+
+        <section aria-labelledby="setup-h" style="background: #FFFFFF; border: 1px solid #DFE2E7; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+          <h2 id="setup-h" style="margin: 0; font-size: 18px; line-height: 28px; font-weight: 600; letter-spacing: -0.01em">Grading setup<span style="font-size: 14px; font-weight: 400; color: #50575E"> · Optional</span></h2>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+            <label data-ds="SelectBox size=lg" style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; line-height: 16px; font-weight: 600; color: #262A30">Grade<span style="height: 40px; padding: 0 12px; border: 1px solid #C9CED4; border-radius: 8px; display: flex; align-items: center; font-size: 14px; font-weight: 400; color: #50575E">Select a grade</span></label>
+            <label data-ds="SelectBox size=lg" style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; line-height: 16px; font-weight: 600; color: #262A30">Subject<span style="height: 40px; padding: 0 12px; border: 1px solid #C9CED4; border-radius: 8px; display: flex; align-items: center; font-size: 14px; font-weight: 400; color: #50575E">Select a subject</span></label>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+</div>
+</body>
+</html>

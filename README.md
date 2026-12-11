@@ -1,4 +1,4 @@
-# Grade Papers: copy redesign (prototype)
+# Grade Papers prototype
 
 Redesign of the Grade Papers admin screen (`/session/admin/grade-papers`) with updated copy:
 
@@ -8,8 +8,20 @@ Redesign of the Grade Papers admin screen (`/session/admin/grade-papers`) with u
 
 Built with Wayground design system (quizizz-ui, Admin theme) tokens.
 
+## Clickable flow
+
+`public/index.html` is a clickable prototype of the Grade Papers flow, built from the "Review friction explorations" canvas:
+
+1. **Upload and set up**: Start grading →
+2. **Grading in progress**: the progress bar fills, then review opens by itself →
+3. **Review by question (Q3, all students)**: Approve all →
+4. **View report**
+
+Most controls work: add/remove papers (menu, or drag files onto the card), class and grade/subject dropdowns, rubric/question set/answer key uploads, strictness, the partial-credit switch, question tiles, student list, approve/undo per student, editable rubric points that update scores, "What we read" editing, View paper, report tabs, sort, Share, Email parents and End session. Each screen also has its own URL: `#setup`, `#grading`, `#review`, `#report`.
+
 ## Files
 
-- `public/index.html`: standalone version of the screen. Opens in any browser; this is what Vercel serves.
-- `public/wayground-logo.png`: logo used by the page.
-- `project/Main.dc.html` and `project/canvas.json`: the original Claude Design canvas source. These render fully only inside the canvas.
+- `public/index.html`: the clickable flow (what Vercel serves at `/`).
+- `public/copy-redesign.html`: the earlier static copy redesign.
+- `public/*.png`: logo and paper images.
+- `project/`: the original Claude Design canvas source for the copy redesign.
